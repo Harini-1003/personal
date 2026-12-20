@@ -7,15 +7,15 @@
  * ╚══════════════════════════════════════════════════════════════════╝
  */
 
-const SENDER_NAME = '[Your Name]';
-const RECEIVER_NAME = '[Their Name]';
+const SENDER_NAME = 'Harini';
+const RECEIVER_NAME = 'Bharath';
 
 export const proposalConfig = {
   // ── Names & Initials ──────────────────────────────────────────────
   senderName: SENDER_NAME,
   receiverName: RECEIVER_NAME,
-  senderInitial: 'Y',
-  receiverInitial: 'T',
+  senderInitial: 'H',
+  receiverInitial: 'B',
 
   // ── Opening Screen ────────────────────────────────────────────────
   landing: {
